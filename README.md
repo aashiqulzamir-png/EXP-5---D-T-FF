@@ -163,8 +163,8 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 ## Output
 
 
-<img width="1920" height="1080" alt="Screenshot (12)" src="https://github.com/user-attachments/assets/b30b1112-7dec-47cf-88e8-449772eb0c38" />
 
+C:\Users\acer\Pictures\Screenshots\Screenshot (12).png
 
 
 
