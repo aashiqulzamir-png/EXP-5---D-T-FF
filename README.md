@@ -161,7 +161,8 @@ Q(next) = T ⊕ Q   (T Flip-Flop)
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 
 **## Output**
-<img width="1920" height="1080" alt="Exp5-DLCD" src="https://github.com/user-attachments/assets/95c704ae-db9d-4857-a899-630e5b39d5e8" />
+<img width="1920" height="1080" alt="Screenshot (12)" src="https://github.com/user-attachments/assets/0c6bdcd3-5e60-4059-9427-923461a5bb95" />
+
 
 
 ## Viva-Voce Questions
