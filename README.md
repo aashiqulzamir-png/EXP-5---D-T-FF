@@ -161,9 +161,7 @@ Q(next) = T ⊕ Q   (T Flip-Flop)
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 
  ** ## Output **
-
-
-<img width="1600" height="900" alt="WhatsApp Image 2026-11-17 at 3 39 55 PM" src="https://github.com/user-attachments/assets/b3981938-6e02-4429-9177-9a1da43ae1ec" />
+<img width="1600" height="900" alt="WhatsApp Image 2026-11-17 at 3 39 55 PM" src="https://github.com/user-attachments/assets/d0eaaf54-ac13-40fa-8182-acf401db56b8" />
 
 
 
