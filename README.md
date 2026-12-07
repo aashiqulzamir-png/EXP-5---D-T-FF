@@ -163,7 +163,8 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
  ** ## Output **
 
 
-<img width="1920" height="1080" alt="Screenshot (12)" src="https://github.com/user-attachments/assets/718db156-a087-4f86-8b70-6a43a130671c" />
+<img width="1600" height="900" alt="WhatsApp Image 2026-11-17 at 3 39 55 PM" src="https://github.com/user-attachments/assets/b3981938-6e02-4429-9177-9a1da43ae1ec" />
+
 
 
 
